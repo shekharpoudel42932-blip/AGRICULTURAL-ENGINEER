@@ -26,11 +26,11 @@ const chips = [
 ---
 
 <PageHeader
-  eyebrow={activeTag ? `Journal · #${activeTag.label}` : `Journal${page.lastPage > 1 ? ` · Page ${page.currentPage} of ${page.lastPage}` : ''}`}
-  title={activeTag ? `#${activeTag.label}` : 'Notes from the field'}
+  eyebrow={activeTag ? `Field level Events · #${activeTag.label}` : `Field level Events${page.lastPage > 1 ? ` · Page ${page.currentPage} of ${page.lastPage}` : ''}`}
+  title={activeTag ? `#${activeTag.label}` : 'Major tasks and lessons learned from the field'}
   description={activeTag
     ? `${activeTag.count} post${activeTag.count === 1 ? '' : 's'} tagged “${activeTag.label}”.`
-    : 'Field notes, research explainers and lessons learned from building things for farms.'}
+    : 'I have been consistently involved in the field level work, le.'}
 >
   <FilterChips items={chips} />
 </PageHeader>
