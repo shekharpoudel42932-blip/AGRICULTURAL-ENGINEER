@@ -24,7 +24,6 @@ const chips = [
   ...tags.map((t) => ({ label: t.label, href: `/blog/tags/${t.slug}`, count: t.count, active: t.slug === activeTag?.slug })),
 ];
 ---
-
 <PageHeader
   eyebrow={activeTag ? `Field level Events · #${activeTag.label}` : `Field level Events${page.lastPage > 1 ? ` · Page ${page.currentPage} of ${page.lastPage}` : ''}`}
   title={activeTag ? `#${activeTag.label}` : 'Major tasks and lessons learned from the field'}
