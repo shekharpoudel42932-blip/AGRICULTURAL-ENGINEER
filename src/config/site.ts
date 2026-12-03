@@ -58,7 +58,7 @@ export const expertise = [
   'Agri-data analytics',
 ];
 
-export const tools = ['AutoCAD', 'QGIS', 'ArcGIS', 'Python', 'R', 'CROPWAT', 'AquaCrop', 'PVsyst', 'MODFLOW'];
+export const tools = ['AutoCAD', 'QGIS', 'ArcGIS', 'Python', 'R', 'CROPWAT 8.0', 'AquaCrop', 'PVsyst', 'MODFLOW 6', 'SWAT'];
 
 /** Items per page on paginated listings */
 export const pageSize = {
