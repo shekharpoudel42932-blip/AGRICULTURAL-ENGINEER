@@ -16,6 +16,8 @@ gallery:
   - { src: ../../assets/covers/Pumping.jpeg, alt: Diesel engine powered pumpset after irrigating 1 ha land in Narainapur, caption: "Me with a farmer and his pumping equipment, Banke" }
   - { src: ../../assets/covers/Interaction.jpeg, alt: Farmers and Agriculture knowledge center interaction program with indigenous Muktakamaiya community in Baijanath Municipality, caption: "Gathering farmers opinion and providing essential suggestions and assitance" }
   - { src: ../../assets/covers/Cauliflower Cultivation.jpeg, alt: Farm under the subsidy scheme with cauliflower at flowering stage, caption: "A success story of a low cost irrigation scheme helping a farmers family to sustain their livelihood" }
+attachments:
+  - { file: ../../assets/files/samples/Questionaire.pdf, title: Questions asked to 120 households, description: KoboCollect Application }
 ---
 ## Objective
 
