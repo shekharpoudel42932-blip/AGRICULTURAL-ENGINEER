@@ -1,0 +1,42 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageHeader from '@/components/ui/PageHeader.astro';
+import Section from '@/components/ui/Section.astro';
+import SectionHeading from '@/components/ui/SectionHeading.astro';
+import Timeline from '@/components/ui/Timeline.astro';
+import TimelineItem from '@/components/cards/TimelineItem.astro';
+import ContactCTA from '@/components/sections/ContactCTA.astro';
+import { getExperience } from '@/lib/content';
+
+const experience = await getExperience();
+---
+
+<BaseLayout title="Experience" description="Professional experience.">
+  <PageHeader
+    eyebrow="Experience"
+    title="Sharpened in the field."
+    description="Years of designing, commissioning and supporting real systems alongside farmers and organizations."
+  />
+
+  <Section class="pt-0 md:pt-0">
+    <SectionHeading index="01" eyebrow="Experience" title="Professional work" />
+    <Timeline>
+      {
+        experience.map(({ data }) => (
+          <TimelineItem
+            title={data.role}
+            subtitle={data.organization}
+            start={data.start}
+            end={data.end}
+            meta={data.location}
+            summary={data.summary}
+            highlights={data.highlights}
+            icon="briefcase"
+          />
+        ))
+      }
+    </Timeline>
+  </Section>
+
+  <ContactCTA />
+</BaseLayout>

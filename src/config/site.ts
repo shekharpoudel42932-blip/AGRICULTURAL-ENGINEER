@@ -22,8 +22,8 @@ export const site = {
 export const nav: NavItem[] = [
   { label: 'Home', href: '/' },
   { label: 'Projects', href: '/projects' },
-  { label: 'Publications', href: '/publications' },
   { label: 'Education', href: '/education' },
+  { label: 'Experience', href: '/experience' },
   { label: 'Certifications', href: '/certifications' },
   { label: 'Blog', href: '/blog' },
   { label: 'About', href: '/about' },
@@ -32,7 +32,7 @@ export const nav: NavItem[] = [
 ];
 
 /** Slide-out menu: a trimmed, re-ordered version of `nav` (the footer keeps the full list) */
-const menuOrder = ['/', '/about', '/projects', '/publications', '/education', '/blog', '/self-drive'];
+const menuOrder = ['/', '/about', '/projects', '/education', '/experience', '/blog', '/self-drive'];
 export const menuNav: NavItem[] = menuOrder.map((href) => nav.find((n) => n.href === href)!).filter(Boolean);
 
 export const socials: Social[] = [
