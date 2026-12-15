@@ -107,6 +107,13 @@ const education = defineCollection({
     degree: z.string(),
     institution: z.string(),
     grade: z.string().optional(),
+    proofs: z.array(
+      z.object({
+        label: z.string(),
+        image: z.string(),
+        alt: z.string(),
+      })
+    ).optional(),
   }),
 });
 
