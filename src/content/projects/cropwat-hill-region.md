@@ -9,7 +9,7 @@ tags: [Irrigation, Crop-water modelling, CROPWAT, SPAW, NASA Power tool]
 pattern: contours
 featured: true
 order: 2
-cover: ../../assets/covers/Studyarea.jpg
+cover: ../../assets/covers/Hill study area.jpeg
 coverAlt: "Illustration of green terraces on a hillside"
 metrics:
   - { label: Crops studied, value: "5" }
