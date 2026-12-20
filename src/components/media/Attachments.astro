@@ -20,7 +20,7 @@ const { items, id = 'files', title = 'Files & downloads', class: className } = A
   items.length > 0 && (
     <section class={cn('not-prose', className)} aria-labelledby={`${id}-heading`}>
       <div class="mb-6 flex items-end justify-between gap-4 border-b border-border pb-4">
-        <h2 id={`${id}-heading`} class="flex items-center gap-2 font-display text-2xl font-medium">
+        <h2 id={`${id}-heading`} class="flex items-center gap-2 font-display text-2xl font-semibold">
           <Icon name="paperclip" class="size-5 text-primary" /> {title}
         </h2>
         <span class="text-sm text-muted-foreground tabular-nums">
@@ -48,7 +48,7 @@ const { items, id = 'files', title = 'Files & downloads', class: className } = A
                   href={f.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  class="inline-flex h-9 items-center gap-1.5 rounded-full border border-foreground/15 px-4 text-sm font-medium transition-colors hover:border-foreground/40 hover:bg-foreground/5"
+                  class="inline-flex h-9 items-center gap-1.5 rounded-md border border-foreground/15 px-4 text-sm font-medium transition-colors hover:border-foreground/40 hover:bg-foreground/5"
                   aria-label={`View ${f.title} (opens in a new tab)`}
                   data-astro-prefetch="false"
                   data-sound="click"
@@ -59,7 +59,7 @@ const { items, id = 'files', title = 'Files & downloads', class: className } = A
               <a
                 href={f.href}
                 download={f.fileName}
-                class="inline-flex h-9 items-center gap-1.5 rounded-full bg-primary px-4 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90"
+                class="inline-flex h-9 items-center gap-1.5 rounded-md bg-primary px-4 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90"
                 aria-label={`Download ${f.title}`}
                 data-astro-prefetch="false"
                 data-sound="click"

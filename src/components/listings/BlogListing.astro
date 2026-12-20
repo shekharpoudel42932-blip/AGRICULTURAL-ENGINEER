@@ -39,14 +39,13 @@ const chips = [
     page.data.length > 0 ? (
       <>
         <div data-stagger>
-          {page.data.map((post) => <PostCard post={post} layout="row" />)}
+          {page.data.map((post) => <PostCard post={post} />)}
         </div>
         <Pagination page={page} baseUrl={baseUrl} label="posts" />
       </>
     ) : (
       <EmptyState
         icon="book"
-        pattern="contours"
         title="No posts yet"
         description="Field notes and write-ups will appear here once the first one is published."
         action={{ label: 'Back to home', href: '/' }}

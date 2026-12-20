@@ -6,7 +6,6 @@ role: Agricultural Engineer, AKC Banke
 location: Banke, Nepal
 status: completed
 tags: [Irrigation, Field survey, KoboToolbox, Banke, Terai district]
-pattern: rows
 featured: true
 order: 1
 cover: ../../assets/covers/Kobo survey.jpeg

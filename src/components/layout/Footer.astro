@@ -1,25 +1,19 @@
 ---
 import { nav, site, socials } from '@/config/site';
 import Container from '@/components/ui/Container.astro';
-import Pattern from '@/components/ui/Pattern.astro';
 import Icon from '@/components/ui/Icon.astro';
 
 const year = new Date().getFullYear();
 ---
 
-<footer class="relative overflow-hidden border-t border-border bg-card pt-20 pb-28 lg:pb-32">
-  <div class="pointer-events-none absolute inset-0 text-primary/10" data-parallax="-0.15">
-    <Pattern variant="contours" />
-  </div>
-
-  <Container class="relative">
+<footer class="border-t border-border pt-16 pb-28 lg:pb-32">
+  <Container>
     <div class="grid gap-12 md:grid-cols-12">
       <div class="md:col-span-7">
-        <p class="eyebrow mb-6" data-reveal="fade">Get in touch</p>
-        <h2 class="text-5xl leading-[0.95] font-medium md:text-7xl" data-split>Let's connect.</h2>
+        <h2 class="text-3xl font-semibold md:text-4xl">Let's connect.</h2>
         <a
           href={`mailto:${site.email}`}
-          class="link-sweep mt-8 font-display text-2xl text-primary md:text-3xl"
+          class="link-sweep mt-4 text-lg text-primary"
           data-sound="click"
           data-reveal
         >

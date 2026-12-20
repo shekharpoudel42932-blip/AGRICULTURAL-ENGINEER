@@ -6,7 +6,6 @@ role: Research Associate
 location: Hill region, Nepal
 status: research
 tags: [Irrigation, Crop-water modelling, CROPWAT, SPAW, NASA Power tool]
-pattern: contours
 featured: true
 order: 2
 cover: ../../assets/covers/Hill study area.jpeg

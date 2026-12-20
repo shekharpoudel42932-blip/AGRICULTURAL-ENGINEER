@@ -40,15 +40,14 @@ const chips = [
   {
     page.data.length > 0 ? (
       <>
-        <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3" data-stagger>
-          {page.data.map((project, i) => <ProjectCard project={project} index={page.start + i} class="h-full" />)}
+        <div class="grid gap-x-8 gap-y-12 md:grid-cols-2 lg:grid-cols-3" data-stagger>
+          {page.data.map((project) => <ProjectCard project={project} />)}
         </div>
         <Pagination page={page} baseUrl={baseUrl} label="projects" />
       </>
     ) : (
       <EmptyState
         icon="sprout"
-        pattern="rows"
         title="Projects are on the way"
         description="Case studies from the field are being written up. Check back soon."
         action={{ label: 'Back to home', href: '/' }}

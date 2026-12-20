@@ -4,60 +4,66 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 /* ------------------------------------------------------------------
- * Design tokens (shadcn-style). Custom "field" palette:
- * soil-dark text · wheat/cream canvas · field-green primary · harvest-amber accent
+ * Design tokens (shadcn-style).
+ * Everything is built from the floating menu's two colours: its soil brown (--nav)
+ * and its amber (--accent), on a plain near-white page.
  * ------------------------------------------------------------------ */
 :root {
-  --radius: 0.75rem;
-
-  --background: oklch(0.975 0.012 85);
-  --foreground: oklch(0.23 0.02 60);
-  --card: oklch(0.99 0.008 85);
-  --card-foreground: oklch(0.23 0.02 60);
-  --popover: oklch(0.99 0.008 85);
-  --popover-foreground: oklch(0.23 0.02 60);
-  --primary: oklch(0.46 0.11 145);
-  --primary-foreground: oklch(0.98 0.01 85);
-  --secondary: oklch(0.93 0.03 125);
-  --secondary-foreground: oklch(0.3 0.05 140);
-  --muted: oklch(0.94 0.016 85);
-  --muted-foreground: oklch(0.48 0.02 60);
-  --accent: oklch(0.8 0.15 78);
-  --accent-foreground: oklch(0.23 0.03 60);
-  --destructive: oklch(0.58 0.2 27);
-  --border: oklch(0.89 0.02 80);
-  --input: oklch(0.89 0.02 80);
-  --ring: oklch(0.46 0.11 145);
+  --radius: 0.375rem; /* matches the floating nav buttons */
 
   /* Floating nav (auge-style) stays dark in both themes */
   --nav: oklch(0.21 0.02 60);
   --nav-foreground: oklch(0.97 0.01 85);
   --nav-muted: oklch(0.7 0.02 80);
+
+  --background: oklch(0.99 0.001 70);
+  --foreground: var(--nav);
+  --card: oklch(1 0 0);
+  --card-foreground: var(--foreground);
+  --popover: oklch(1 0 0);
+  --popover-foreground: var(--foreground);
+  --primary: var(--nav);
+  --primary-foreground: var(--nav-foreground);
+  --secondary: oklch(0.945 0.004 70);
+  --secondary-foreground: oklch(0.3 0.02 60);
+  --muted: oklch(0.955 0.003 70);
+  --muted-foreground: oklch(0.47 0.014 60);
+  --accent: oklch(0.8 0.15 78);
+  --accent-foreground: oklch(0.23 0.03 60);
+  --destructive: oklch(0.55 0.2 27);
+  --border: oklch(0.885 0.005 70);
+  --input: oklch(0.8 0.008 70);
+  --ring: var(--nav);
+
+  /* Landing section: soft wheat by day, soil brown with an amber name by night */
+  --hero: oklch(0.875 0.085 83);
+  --hero-foreground: var(--nav);
+  --hero-title: var(--nav);
 }
 
 .dark {
-  --background: oklch(0.17 0.012 70);
-  --foreground: oklch(0.95 0.015 85);
-  --card: oklch(0.205 0.014 70);
-  --card-foreground: oklch(0.95 0.015 85);
-  --popover: oklch(0.205 0.014 70);
-  --popover-foreground: oklch(0.95 0.015 85);
-  --primary: oklch(0.74 0.14 145);
-  --primary-foreground: oklch(0.18 0.03 145);
-  --secondary: oklch(0.27 0.03 140);
-  --secondary-foreground: oklch(0.9 0.04 130);
-  --muted: oklch(0.24 0.014 70);
-  --muted-foreground: oklch(0.7 0.02 80);
+  --nav: oklch(0.255 0.016 70);
+
+  --background: oklch(0.175 0.008 65);
+  --foreground: oklch(0.95 0.006 80);
+  --card: oklch(0.21 0.01 65);
+  --popover: oklch(0.21 0.01 65);
+  --primary: var(--accent); /* brown buttons would vanish on a dark page */
+  --primary-foreground: var(--accent-foreground);
+  --secondary: oklch(0.27 0.012 65);
+  --secondary-foreground: oklch(0.9 0.01 80);
+  --muted: oklch(0.24 0.01 65);
+  --muted-foreground: oklch(0.71 0.012 75);
   --accent: oklch(0.82 0.15 78);
   --accent-foreground: oklch(0.2 0.03 60);
-  --destructive: oklch(0.65 0.2 25);
-  --border: oklch(0.3 0.015 70);
-  --input: oklch(0.3 0.015 70);
-  --ring: oklch(0.74 0.14 145);
+  --destructive: oklch(0.68 0.18 25);
+  --border: oklch(0.31 0.01 65);
+  --input: oklch(0.4 0.012 65);
+  --ring: var(--accent);
 
-  --nav: oklch(0.255 0.016 70);
-  --nav-foreground: oklch(0.97 0.01 85);
-  --nav-muted: oklch(0.7 0.02 80);
+  --hero: oklch(0.335 0.034 60);
+  --hero-foreground: oklch(0.95 0.015 80);
+  --hero-title: var(--accent);
 }
 
 @theme inline {
@@ -79,6 +85,9 @@
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
+  --color-hero: var(--hero);
+  --color-hero-foreground: var(--hero-foreground);
+  --color-hero-title: var(--hero-title);
   --color-nav: var(--nav);
   --color-nav-foreground: var(--nav-foreground);
   --color-nav-muted: var(--nav-muted);
@@ -86,13 +95,14 @@
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
-  --radius-xl: calc(var(--radius) + 4px);
+  --radius-xl: var(--radius);
+  --radius-2xl: var(--radius);
 
-  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
-  --font-display: "Fraunces Variable", ui-serif, Georgia, serif;
+  --font-sans: "Archivo Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Archivo Variable", ui-sans-serif, system-ui, sans-serif;
 
   --text-menu: clamp(1.75rem, min(6vw, 5.4svh), 3.25rem);
-  --text-display: clamp(3.25rem, 11vw, 9rem);
+  --text-display: clamp(3rem, 8.5vw, 7.5rem);
 
   --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
 }
@@ -110,7 +120,6 @@
   }
   body {
     @apply bg-background text-foreground font-sans;
-    font-feature-settings: "ss01", "cv11";
   }
   ::selection {
     @apply bg-accent text-accent-foreground;
@@ -120,7 +129,6 @@
   }
   h1, h2, h3, h4 {
     @apply font-display tracking-tight;
-    font-variation-settings: "SOFT" 50, "WONK" 0;
   }
 }
 
@@ -154,7 +162,7 @@
   }
 
   .eyebrow {
-    @apply text-xs font-medium tracking-[0.18em] text-muted-foreground uppercase;
+    @apply text-sm text-muted-foreground;
   }
 }
 
@@ -167,10 +175,10 @@
     --tw-prose-links: var(--primary);
     --tw-prose-bold: var(--foreground);
     --tw-prose-counters: var(--muted-foreground);
-    --tw-prose-bullets: var(--accent);
+    --tw-prose-bullets: var(--muted-foreground);
     --tw-prose-hr: var(--border);
     --tw-prose-quotes: var(--foreground);
-    --tw-prose-quote-borders: var(--accent);
+    --tw-prose-quote-borders: var(--primary);
     --tw-prose-captions: var(--muted-foreground);
     --tw-prose-code: var(--foreground);
     --tw-prose-pre-code: var(--foreground);

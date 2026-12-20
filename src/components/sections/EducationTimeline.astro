@@ -9,7 +9,7 @@ const education = await getEducation();
 ---
 
 <Section>
-  <SectionHeading index="03" eyebrow="Education" title="Academic roots" link={{ label: 'Education', href: '/education' }} />
+  <SectionHeading eyebrow="Education" title="Academic roots" link={{ label: 'Education', href: '/education' }} />
   <Timeline>
     {
       education.map(({ data }) => (
@@ -20,7 +20,6 @@ const education = await getEducation();
           end={data.end}
           meta={data.grade}
           summary={data.summary}
-          icon="graduation"
         />
       ))
     }

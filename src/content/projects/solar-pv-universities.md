@@ -6,7 +6,6 @@ role: Undergraduate Thesis
 location: Purwanchal Engineering Campus, Dharan
 status: research
 tags: [Solar PV, PVSyst, Techno-Economic Assessment, Environmental Assessment, Nepal]
-pattern: grid
 featured: false
 order: 3
 cover: ../../assets/covers/Sunpath.jpg

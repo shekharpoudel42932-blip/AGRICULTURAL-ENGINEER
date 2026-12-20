@@ -9,18 +9,15 @@ import Certifications from '@/components/sections/Certifications.astro';
 import PublicationList from '@/components/sections/PublicationList.astro';
 import LatestPosts from '@/components/sections/LatestPosts.astro';
 import ContactCTA from '@/components/sections/ContactCTA.astro';
-import Marquee from '@/components/layout/Marquee.astro';
-import { expertise } from '@/config/site';
 ---
 
 <BaseLayout>
   <Hero />
   <Stats />
   <About />
-  <Marquee items={expertise} class="border-y border-border text-muted-foreground" />
   <FeaturedProjects />
   <EducationTimeline />
-  <Certifications index="04" />
+  <Certifications />
   <PublicationList />
   <LatestPosts />
   <ContactCTA />

@@ -1,6 +1,7 @@
 ---
 import { render } from 'astro:content';
 import BaseLayout from '@/layouts/BaseLayout.astro';
+import BackButton from '@/components/ui/BackButton.astro';
 import Container from '@/components/ui/Container.astro';
 import Badge from '@/components/ui/Badge.astro';
 import Tag from '@/components/ui/Tag.astro';
@@ -23,7 +24,7 @@ export async function getStaticPaths() {
 
 const { project, next } = Astro.props;
 const { Content } = await render(project);
-const { title, summary, year, role, location, status, tags, metrics, links, cover, coverAlt, pattern, gallery } = project.data;
+const { title, summary, year, role, location, status, tags, metrics, links, cover, coverAlt, gallery } = project.data;
 const files = resolveAttachments(project.filePath, project.data.attachments);
 const ogImage = await ogImageFor(cover);
 const facts = [
@@ -35,23 +36,21 @@ const facts = [
 
 <BaseLayout title={title} description={summary} type="article" image={ogImage}>
   <article>
-    <header class="pt-36 pb-12 md:pt-48">
+    <header class="pt-6 pb-10 md:pt-8">
       <Container>
-        <a href="/projects" class="link-sweep mb-10 text-sm text-muted-foreground" data-reveal="fade" data-sound="click">
-          <Icon name="arrow-left" class="size-4" /> All projects
-        </a>
+        <BackButton href="/projects" label="All projects" />
         <div class="mb-6 flex flex-wrap gap-2" data-reveal="fade">
           <Badge variant="primary" class="capitalize">{status}</Badge>
           {tags.map((t) => <Tag label={t} linked base="/projects/tags" />)}
         </div>
-        <h1 class="max-w-5xl text-4xl leading-[1] font-medium text-balance md:text-7xl" data-split>{title}</h1>
-        <p class="mt-8 max-w-2xl text-xl text-muted-foreground" data-reveal>{summary}</p>
+        <h1 class="max-w-5xl text-4xl leading-[1.05] font-semibold text-balance md:text-6xl" data-split>{title}</h1>
+        <p class="mt-8 max-w-3xl text-xl text-muted-foreground" data-reveal>{summary}</p>
       </Container>
     </header>
 
     <Container>
       <div data-reveal="scale">
-        <CoverImage src={cover} alt={coverAlt ?? title} pattern={pattern} class="aspect-[16/8] rounded-2xl" sizes="(min-width: 1280px) 1200px, 100vw" priority />
+        <CoverImage src={cover} alt={coverAlt ?? title} class="aspect-[16/8] rounded-2xl" sizes="(min-width: 1600px) 1520px, 100vw" priority />
       </div>
 
       <div class="mt-16 grid gap-12 md:grid-cols-12">
@@ -85,14 +84,14 @@ const facts = [
               <dl class="mb-12 grid grid-cols-2 gap-3 sm:grid-cols-3 md:gap-4" data-stagger>
                 {metrics.map((m) => (
                   <div class="flex min-w-0 flex-col rounded-xl border border-border bg-card p-4 md:p-5">
-                    <dd class="font-display text-xl leading-tight font-medium text-balance break-words text-primary sm:text-2xl lg:text-3xl">{m.value}</dd>
+                    <dd class="font-display text-xl leading-tight font-semibold text-balance break-words text-primary sm:text-2xl lg:text-3xl">{m.value}</dd>
                     <dt class="mt-2 text-xs leading-snug text-muted-foreground md:text-sm">{m.label}</dt>
                   </div>
                 ))}
               </dl>
             )
           }
-          <div class="prose prose-lg prose-field max-w-none prose-headings:font-display prose-headings:font-medium" data-reveal>
+          <div class="prose prose-lg prose-field max-w-none prose-headings:font-display prose-headings:font-semibold" data-reveal>
             <Content />
           </div>
           <Gallery items={gallery} id={`${project.id}-gallery`} class="mt-16" />
@@ -102,13 +101,13 @@ const facts = [
 
       {
         next && next.id !== project.id && (
-          <a href={`/projects/${next.id}`} class="group mt-24 block border-t border-border pt-10" data-sound="click">
+          <a href={`/projects/${next.id}`} class="group mt-24 mb-20 block border-t border-border pt-10" data-sound="click">
             <span class="eyebrow">Next project</span>
             <span class="mt-4 flex items-end justify-between gap-6">
-              <span class="font-display text-3xl leading-tight font-medium transition-colors group-hover:text-primary md:text-6xl">
+              <span class="font-display text-3xl leading-tight font-semibold transition-colors group-hover:text-primary md:text-6xl">
                 {next.data.title}
               </span>
-              <span class="grid size-14 shrink-0 place-items-center rounded-full border border-border transition-all duration-500 group-hover:-rotate-45 group-hover:border-primary group-hover:bg-primary group-hover:text-primary-foreground">
+              <span class="grid size-14 shrink-0 place-items-center rounded-md border border-border transition-all duration-500 group-hover:border-primary group-hover:bg-primary group-hover:text-primary-foreground">
                 <Icon name="arrow-right" />
               </span>
             </span>

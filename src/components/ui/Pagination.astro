@@ -26,7 +26,7 @@ for (let n = 1; n <= last; n++) {
   else if (items.at(-1) !== 'gap') items.push('gap');
 }
 
-const btn = 'inline-flex h-11 items-center justify-center gap-2 rounded-full border border-border px-4 text-sm font-medium transition-colors';
+const btn = 'inline-flex h-11 items-center justify-center gap-2 rounded-md border border-border px-4 text-sm font-medium transition-colors';
 ---
 
 {
@@ -59,7 +59,7 @@ const btn = 'inline-flex h-11 items-center justify-center gap-2 rounded-full bor
                 <a
                   href={urlFor(n)}
                   class={cn(
-                    'grid size-11 place-items-center rounded-full text-sm tabular-nums transition-colors',
+                    'grid size-11 place-items-center rounded-md text-sm tabular-nums transition-colors',
                     n === current ? 'bg-foreground text-background' : 'hover:bg-foreground/5',
                   )}
                   aria-current={n === current ? 'page' : undefined}

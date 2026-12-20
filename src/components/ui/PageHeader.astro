@@ -1,4 +1,5 @@
 ---
+import BackButton from '@/components/ui/BackButton.astro';
 import Container from './Container.astro';
 
 interface Props {
@@ -9,11 +10,12 @@ interface Props {
 const { eyebrow, title, description } = Astro.props;
 ---
 
-<header class="relative overflow-hidden pt-36 pb-16 md:pt-48 md:pb-24">
+<header class="pt-6 pb-10 md:pt-8 md:pb-12">
   <Container>
-    <p class="eyebrow mb-6" data-reveal="fade">{eyebrow}</p>
-    <h1 class="max-w-5xl text-5xl leading-[0.95] font-medium md:text-8xl" data-split>{title}</h1>
-    {description && <p class="mt-8 max-w-2xl text-lg text-muted-foreground md:text-xl" data-reveal>{description}</p>}
+    <BackButton />
+    <p class="eyebrow mb-4" data-reveal="fade">{eyebrow}</p>
+    <h1 class="max-w-6xl text-4xl leading-[1.05] font-semibold text-balance md:text-6xl" data-split>{title}</h1>
+    {description && <p class="mt-6 max-w-3xl text-lg text-muted-foreground md:text-xl" data-reveal>{description}</p>}
     <slot />
   </Container>
 </header>

@@ -66,7 +66,6 @@ const projects = defineCollection({
       location: z.string().optional(),
       status: z.enum(['completed', 'ongoing', 'research']).default('completed'),
       tags: z.array(z.string()).default([]),
-      pattern: z.enum(['rows', 'contours', 'grid', 'drops']).default('rows'),
       cover: cover(image),
       coverAlt: z.string().optional(),
       gallery: gallery(image),
@@ -97,7 +96,18 @@ const timeline = z.object({
   end: z.string().default('Present'),
   location: z.string().optional(),
   summary: z.string().optional(),
-  highlights: z.array(z.string()).default([]),
+  /** Plain text, or text with a `proof` image (a path inside public/) that opens in the lightbox */
+  highlights: z
+    .array(
+      z.union([
+        z.string(),
+        z.object({
+          text: z.string(),
+          proof: z.object({ label: z.string(), image: z.string(), caption: z.string().optional() }),
+        }),
+      ]),
+    )
+    .default([]),
   order: z.number().default(0),
 });
 
@@ -107,13 +117,6 @@ const education = defineCollection({
     degree: z.string(),
     institution: z.string(),
     grade: z.string().optional(),
-    proofs: z.array(
-      z.object({
-        label: z.string(),
-        image: z.string(),
-        alt: z.string(),
-      })
-    ).optional(),
   }),
 });
 
