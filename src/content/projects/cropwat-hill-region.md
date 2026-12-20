@@ -16,7 +16,7 @@ metrics:
   - { label: Model, value: "CROPWAT 8.0" }
 # SAMPLE: placeholder gallery & files for previewing; replace with real ones
 gallery:
-  - { src: ../../assets/covers/Studyarea.jpg, alt: Study Area Map, caption: "Hilly region: Area of this study" }
+  - { src: ../../assets/covers/Hill study area.jpeg, alt: Study Area Map, caption: "Hilly region: Area of this study" }
   - { src: ../../assets/covers/Methodology flowchart.png, alt: Steps , caption: "Methodology: Overview of the study" }
   - { src: ../../assets/covers/SPAW software.PNG, alt: Soil Plant Air and Water, caption: "Soil Data Calculation tool" }
 attachments:
