@@ -1,5 +1,5 @@
 ---
-import { expertise, site } from '@/config/site';
+import { expertise } from '@/config/site';
 import Section from '@/components/ui/Section.astro';
 import SectionHeading from '@/components/ui/SectionHeading.astro';
 import LinkArrow from '@/components/ui/LinkArrow.astro';
@@ -8,11 +8,11 @@ import LinkArrow from '@/components/ui/LinkArrow.astro';
 <Section id="about">
   <div class="grid gap-12 md:grid-cols-12">
     <div class="md:col-span-7">
-      <SectionHeading index="01" eyebrow="About" title="Grounded, persistent, and motivated to make a difference." class="mb-8 md:mb-8" />
-      <div class="max-w-2xl space-y-5 text-lg leading-relaxed text-muted-foreground" data-reveal>
+      <SectionHeading eyebrow="About" title="Grounded, persistent, and motivated to make a difference." class="mb-8 md:mb-8" />
+      <div class="max-w-4xl space-y-5 text-lg leading-relaxed text-muted-foreground" data-reveal>
         <p>
           I'm Shekhar Poudel from Nepal, an agricultural engineer who designs practical systems that farmers can actually afford
-          and maintain. My work involves subsidized irrigation schemes(Shallow & Deep tubewells), agriculture extension servises, farm trainings, climate-smart agriculture, farm machinery implements and
+          and maintain. My work involves subsidized irrigation schemes (shallow and deep tubewells), agricultural extension services, farm trainings, climate-smart agriculture, farm machinery implements and
           solar devices and post-harvest technologies.
         </p>
         <p>
@@ -23,12 +23,12 @@ import LinkArrow from '@/components/ui/LinkArrow.astro';
       <LinkArrow href="/about" class="mt-8" data-reveal="fade">More about me</LinkArrow>
     </div>
 
-    <aside class="md:col-span-5 md:pt-24">
-      <p class="eyebrow mb-5" data-reveal="fade">Areas of expertise</p>
-      <ul class="flex flex-wrap gap-2" data-stagger>
+    <aside class="md:col-span-4 md:col-start-9">
+      <h3 class="mb-3 text-base font-semibold" data-reveal="fade">Areas of expertise</h3>
+      <ul class="divide-y divide-border border-y border-border" data-stagger>
         {
           expertise.map((e) => (
-            <li class="rounded-full border border-border bg-card px-4 py-2 text-sm transition-colors duration-300 hover:border-primary hover:bg-primary hover:text-primary-foreground" data-sound="hover">
+            <li class="py-2.5">
               {e}
             </li>
           ))

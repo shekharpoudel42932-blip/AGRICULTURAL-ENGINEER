@@ -38,7 +38,7 @@ const tabs = [
             type="button"
             role="tab"
             aria-selected={i === 0 ? 'true' : 'false'}
-            class="inline-flex items-center gap-1.5 rounded-full border border-border px-4 py-2 text-sm transition-colors hover:border-foreground/40 aria-selected:border-foreground aria-selected:bg-foreground aria-selected:text-background"
+            class="inline-flex items-center gap-1.5 rounded-md border border-border px-4 py-2 text-sm transition-colors hover:border-foreground/40 aria-selected:border-foreground aria-selected:bg-foreground aria-selected:text-background"
             data-filter={t.id}
             data-sound="click"
           >
@@ -61,7 +61,6 @@ const tabs = [
             class="hidden"
             reveal={false}
             icon="award"
-            pattern="grid"
             compact
             title="Nothing in this category yet"
             description="Try another filter to see the rest of the credentials."
@@ -71,7 +70,6 @@ const tabs = [
       ) : (
         <EmptyState
           icon="award"
-          pattern="grid"
           title="Credentials coming soon"
           description="Certificates and training records will be added here shortly."
           action={{ label: 'Back to home', href: '/' }}

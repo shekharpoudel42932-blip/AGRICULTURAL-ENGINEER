@@ -7,6 +7,7 @@
 import type { CollectionEntry } from 'astro:content';
 import { render } from 'astro:content';
 import BaseLayout from './BaseLayout.astro';
+import BackButton from '@/components/ui/BackButton.astro';
 import Container from '@/components/ui/Container.astro';
 import CoverImage from '@/components/ui/CoverImage.astro';
 import ContactCTA from '@/components/sections/ContactCTA.astro';
@@ -27,11 +28,12 @@ const ogImage = await ogImageFor(cover);
   <div class="fixed inset-x-0 top-0 z-50 h-0.5 origin-left bg-accent" data-progress aria-hidden="true"></div>
 
   <article>
-    <header class="pt-36 pb-12 md:pt-48">
+    <header class="pt-6 pb-10 md:pt-8">
       <Container>
+        <BackButton />
         {eyebrow && <p class="eyebrow mb-6" data-reveal="fade">{eyebrow}</p>}
-        <h1 class="max-w-5xl text-5xl leading-[0.95] font-medium text-balance md:text-8xl" data-split>{title}</h1>
-        <p class="mt-8 max-w-2xl text-xl text-muted-foreground" data-reveal>{description}</p>
+        <h1 class="max-w-5xl text-4xl leading-[1.05] font-semibold text-balance md:text-6xl" data-split>{title}</h1>
+        <p class="mt-8 max-w-3xl text-xl text-muted-foreground" data-reveal>{description}</p>
       </Container>
     </header>
 
@@ -39,7 +41,7 @@ const ogImage = await ogImageFor(cover);
       {
         cover && (
           <div data-reveal="scale">
-            <CoverImage src={cover} alt={coverAlt ?? title} class="aspect-[16/8] rounded-2xl" sizes="(min-width: 1280px) 1200px, 100vw" priority />
+            <CoverImage src={cover} alt={coverAlt ?? title} class="aspect-[16/8] rounded-2xl" sizes="(min-width: 1600px) 1520px, 100vw" priority />
           </div>
         )
       }
@@ -87,7 +89,7 @@ const ogImage = await ogImageFor(cover);
 
         <div class="md:col-span-8">
           <div
-            class="prose prose-lg prose-field max-w-none prose-headings:scroll-mt-28 prose-headings:font-display prose-headings:font-medium prose-blockquote:font-display prose-blockquote:text-2xl prose-blockquote:leading-snug prose-blockquote:font-normal prose-blockquote:not-italic md:prose-xl"
+            class="prose prose-lg prose-field max-w-none prose-headings:scroll-mt-28 prose-headings:font-display prose-headings:font-semibold prose-blockquote:font-display prose-blockquote:text-2xl prose-blockquote:leading-snug prose-blockquote:font-normal prose-blockquote:not-italic md:prose-xl"
             data-reveal
           >
             <Content />

@@ -10,14 +10,12 @@ interface Props extends Omit<HTMLAttributes<'a'>, 'type'> {
   variant?: Variant;
   size?: Size;
   type?: 'button' | 'submit' | 'reset';
-  /** Subtle magnetic pull toward the cursor */
-  magnetic?: boolean;
 }
 
-const { href, variant = 'primary', size = 'md', type = 'button', magnetic = true, class: className, ...rest } = Astro.props;
+const { href, variant = 'primary', size = 'md', type = 'button', class: className, ...rest } = Astro.props;
 
 const base =
-  'group/btn relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-full font-medium whitespace-nowrap transition-colors duration-300 disabled:pointer-events-none disabled:opacity-50';
+  'group/btn relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-md font-medium whitespace-nowrap transition-colors duration-300 disabled:pointer-events-none disabled:opacity-50';
 const variants: Record<Variant, string> = {
   primary: 'bg-primary text-primary-foreground hover:bg-primary/90',
   secondary: 'bg-secondary text-secondary-foreground hover:bg-secondary/80',
@@ -38,9 +36,8 @@ const Tag = href ? 'a' : 'button';
   href={href}
   type={href ? undefined : type}
   class={classes}
-  data-magnetic={magnetic ? '' : undefined}
   data-sound="click"
   {...rest}
 >
-  <span class="relative z-10 inline-flex items-center gap-2" data-magnetic-inner><slot /></span>
+  <span class="relative z-10 inline-flex items-center gap-2"><slot /></span>
 </Tag>

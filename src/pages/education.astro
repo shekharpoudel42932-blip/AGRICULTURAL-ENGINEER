@@ -20,7 +20,7 @@ const education = await getEducation();
   />
 
   <Section class="pt-0 md:pt-0">
-    <SectionHeading index="01" eyebrow="Education" title="Degrees" />
+    <SectionHeading eyebrow="Education" title="Degrees" />
     <Timeline>
       {
         education.map(({ data }) => (
@@ -32,14 +32,13 @@ const education = await getEducation();
             meta={[data.grade, data.location].filter(Boolean).join(' · ')}
             summary={data.summary}
             highlights={data.highlights}
-            icon="graduation"
           />
         ))
       }
     </Timeline>
   </Section>
 
-  <Certifications index="02" />
+  <Certifications />
 
   <ContactCTA />
 </BaseLayout>

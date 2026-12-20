@@ -1,6 +1,5 @@
 ---
-import '@fontsource-variable/inter';
-import '@fontsource-variable/fraunces';
+import '@fontsource-variable/archivo';
 import '@/styles/global.css';
 import { ClientRouter } from 'astro:transitions';
 import { site } from '@/config/site';
@@ -40,8 +39,8 @@ const ogImage = new URL(image, Astro.site);
     <meta property="og:url" content={canonical} />
     <meta property="og:image" content={ogImage} />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="theme-color" content="#f8f4ec" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#1a1712" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#fcfbfb" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#13100d" media="(prefers-color-scheme: dark)" />
 
     <!-- Theme + JS flag before paint (and re-applied to each incoming page during view transitions) -->
     <script is:inline>

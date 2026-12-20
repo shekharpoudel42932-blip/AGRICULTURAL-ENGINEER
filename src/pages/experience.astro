@@ -19,7 +19,7 @@ const experience = await getExperience();
   />
 
   <Section class="pt-0 md:pt-0">
-    <SectionHeading index="01" eyebrow="Experience" title="Professional work" />
+    <SectionHeading eyebrow="Experience" title="Professional work" />
     <Timeline>
       {
         experience.map(({ data }) => (
@@ -31,7 +31,6 @@ const experience = await getExperience();
             meta={data.location}
             summary={data.summary}
             highlights={data.highlights}
-            icon="briefcase"
           />
         ))
       }

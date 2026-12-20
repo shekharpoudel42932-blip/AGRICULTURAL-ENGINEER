@@ -66,7 +66,6 @@ const projects = defineCollection({
       location: z.string().optional(),
       status: z.enum(['completed', 'ongoing', 'research']).default('completed'),
       tags: z.array(z.string()).default([]),
-      pattern: z.enum(['rows', 'contours', 'grid', 'drops']).default('rows'),
       cover: cover(image),
       coverAlt: z.string().optional(),
       gallery: gallery(image),

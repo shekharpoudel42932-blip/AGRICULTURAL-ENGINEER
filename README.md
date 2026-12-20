@@ -33,7 +33,7 @@ coverAlt: "Golden wheat field under a clear sky"
 ```
 
 Put local images in `src/assets/`. The cover appears on cards, on the detail page and as the page's `og:image`.
-Without a cover, projects fall back to a line pattern and blog cards fall back to text only.
+Without a cover, projects fall back to a plain tinted block and blog cards fall back to text only.
 The sample illustrations in `src/assets/covers/` are placeholders; replace them with real photos.
 
 ### Image galleries and downloadable files
@@ -91,7 +91,7 @@ src/
   components/ui        primitives: Button, Badge, Card, Section, Icon, Pattern, Timeline…
   components/cards     ProjectCard, PostCard, PublicationItem, TimelineItem
   components/sections  home-page blocks (Hero, Stats, About, …)
-  components/layout    Header, MenuNav (auge-style), Sound/Theme toggles, Footer, Marquee
+  components/layout    Header, MenuNav (auge-style), Sound/Theme toggles, Footer
   layouts/             BaseLayout (SEO, ClientRouter), PostLayout
   lib/                 utils (cn, dates), content queries
   scripts/             animations, hover, menu, sound, theme, lifecycle
@@ -102,7 +102,7 @@ src/
 Add these to any element. No extra JS is needed.
 
 `data-reveal[="fade-up|fade|scale"]`, `data-delay`, `data-stagger`, `data-split[="lines|words|chars"]`,
-`data-parallax="0.2"`, `data-counter="120"`, `data-draw`, `data-draw-line`, `data-magnetic`, `data-card`,
+`data-counter="120"`,
 `data-sound="hover|click"`.
 
 Sounds are synthesised with the Web Audio API and are off by default; visitors turn them on with the speaker toggle.

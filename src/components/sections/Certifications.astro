@@ -6,17 +6,15 @@ import CertificationCard from '@/components/cards/CertificationCard.astro';
 import EmptyState from '@/components/ui/EmptyState.astro';
 
 interface Props {
-  index?: string;
   limit?: number;
 }
-const { index = '04', limit = 3 } = Astro.props;
+const { limit = 3 } = Astro.props;
 const featured = await getCertifications({ featured: true });
 const items = (featured.length ? featured : await getCertifications()).slice(0, limit);
 ---
 
 <Section>
   <SectionHeading
-    index={index}
     eyebrow="Training & certification"
     title="Always learning"
     description="Professional certifications and training that keep my field practice current."
@@ -28,7 +26,7 @@ const items = (featured.length ? featured : await getCertifications()).slice(0, 
         {items.map((cert) => <CertificationCard cert={cert} />)}
       </div>
     ) : (
-      <EmptyState compact icon="award" pattern="grid" title="Credentials coming soon" description="Certificates and training records will be added shortly." />
+      <EmptyState compact icon="award" title="Credentials coming soon" description="Certificates and training records will be added shortly." />
     )
   }
 </Section>

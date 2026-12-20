@@ -5,6 +5,7 @@
  */
 import type { CollectionEntry } from 'astro:content';
 import BaseLayout from './BaseLayout.astro';
+import BackButton from '@/components/ui/BackButton.astro';
 import Container from '@/components/ui/Container.astro';
 import Tag from '@/components/ui/Tag.astro';
 import Icon from '@/components/ui/Icon.astro';
@@ -36,16 +37,14 @@ const facts = [
   <div class="fixed inset-x-0 top-0 z-50 h-0.5 origin-left bg-accent" data-progress aria-hidden="true"></div>
 
   <article>
-    <header class="pt-36 pb-12 md:pt-48">
+    <header class="pt-6 pb-10 md:pt-8">
       <Container>
-        <a href="/blog" class="link-sweep mb-10 text-sm text-muted-foreground" data-reveal="fade" data-sound="click">
-          <Icon name="arrow-left" class="size-4" /> All posts
-        </a>
+        <BackButton href="/blog" label="All posts" />
         <div class="mb-6 flex flex-wrap gap-2" data-reveal="fade">
           {tags.map((t) => <Tag label={t} linked />)}
         </div>
-        <h1 class="max-w-5xl text-4xl leading-[1] font-medium text-balance md:text-7xl" data-split>{title}</h1>
-        <p class="mt-8 max-w-2xl text-xl text-muted-foreground" data-reveal>{description}</p>
+        <h1 class="max-w-5xl text-4xl leading-[1.05] font-semibold text-balance md:text-6xl" data-split>{title}</h1>
+        <p class="mt-8 max-w-3xl text-xl text-muted-foreground" data-reveal>{description}</p>
       </Container>
     </header>
 
@@ -53,7 +52,7 @@ const facts = [
       {
         cover && (
           <div class="mb-16" data-reveal="scale">
-            <CoverImage src={cover} alt={coverAlt ?? ''} class="aspect-[16/8] rounded-2xl" sizes="(min-width: 1280px) 1200px, 100vw" priority />
+            <CoverImage src={cover} alt={coverAlt ?? ''} class="aspect-[16/8] rounded-2xl" sizes="(min-width: 1600px) 1520px, 100vw" priority />
           </div>
         )
       }
@@ -86,7 +85,7 @@ const facts = [
         </aside>
 
         <div class="md:col-span-8">
-          <div class="prose prose-lg prose-field max-w-none prose-headings:font-display prose-headings:font-medium prose-a:underline-offset-4" data-reveal>
+          <div class="prose prose-lg prose-field max-w-none prose-headings:font-display prose-headings:font-semibold prose-a:underline-offset-4" data-reveal>
             <slot />
           </div>
 
@@ -121,9 +120,9 @@ const facts = [
       <a href="/blog" class="group mt-24 mb-24 block border-t border-border pt-10" data-sound="click">
         <span class="eyebrow">Keep reading</span>
         <span class="mt-4 flex items-end justify-between gap-6">
-          <span class="font-display text-3xl leading-tight font-medium transition-colors group-hover:text-primary md:text-6xl">Back to the journal</span>
+          <span class="font-display text-3xl leading-tight font-semibold transition-colors group-hover:text-primary md:text-6xl">Back to the journal</span>
           <span
-            class="grid size-14 shrink-0 place-items-center rounded-full border border-border transition-all duration-500 group-hover:-rotate-45 group-hover:border-primary group-hover:bg-primary group-hover:text-primary-foreground"
+            class="grid size-14 shrink-0 place-items-center rounded-md border border-border transition-all duration-500 group-hover:border-primary group-hover:bg-primary group-hover:text-primary-foreground"
           >
             <Icon name="arrow-right" />
           </span>

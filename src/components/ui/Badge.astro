@@ -15,6 +15,6 @@ const variants: Record<Variant, string> = {
 };
 ---
 
-<span class={cn('inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-medium', variants[variant], className)} {...rest}>
+<span class={cn('inline-flex items-center rounded-md px-2.5 py-0.5 text-xs font-medium', variants[variant], className)} {...rest}>
   <slot />
 </span>

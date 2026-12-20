@@ -8,7 +8,6 @@ import { getImage } from 'astro:assets';
 import Card from '@/components/ui/Card.astro';
 import Badge from '@/components/ui/Badge.astro';
 import CoverImage from '@/components/ui/CoverImage.astro';
-import Pattern from '@/components/ui/Pattern.astro';
 import Icon from '@/components/ui/Icon.astro';
 import { cn, formatDate } from '@/lib/utils';
 
@@ -43,34 +42,31 @@ const expired = expires ? expires.valueOf() < Date.now() : false;
         data-sound="click"
       >
         <CoverImage src={image} alt={imageAlt ?? `Certificate: ${title}`} class="aspect-[1.414] bg-muted" sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw" widths={[480, 800]} zoom />
-        <span class="absolute right-3 bottom-3 inline-flex translate-y-1 items-center gap-1.5 rounded-full bg-foreground/90 px-3 py-1.5 text-xs font-medium text-background opacity-0 transition-all duration-300 group-hover:translate-y-0 group-hover:opacity-100">
+        <span class="absolute right-3 bottom-3 inline-flex translate-y-1 items-center gap-1.5 rounded-md bg-foreground/90 px-3 py-1.5 text-xs font-medium text-background opacity-0 transition-all duration-300 group-hover:translate-y-0 group-hover:opacity-100">
           <Icon name="maximize" class="size-3.5" /> View certificate
         </span>
       </a>
     ) : (
-      <div class="relative grid aspect-[1.414] place-items-center overflow-hidden border-b border-border bg-muted/60 text-primary/30">
-        <Pattern variant="contours" class="absolute inset-0" />
-        <span class="relative grid size-20 place-items-center rounded-full border border-border bg-card text-primary shadow-sm">
-          <Icon name={type === 'certification' ? 'badge-check' : 'award'} class="size-9" strokeWidth={1.4} />
-        </span>
+      <div class="relative grid aspect-[1.414] place-items-center overflow-hidden border-b border-border bg-muted text-muted-foreground">
+        <Icon name={type === 'certification' ? 'badge-check' : 'award'} class="size-10" strokeWidth={1.4} />
       </div>
     )
   }
 
   <div class="flex flex-1 flex-col p-6">
     <div class="mb-4 flex items-center justify-between gap-3">
-      <Badge variant={type === 'certification' ? 'primary' : 'accent'}>{type === 'certification' ? 'Certification' : 'Training'}</Badge>
+      <Badge variant={type === 'certification' ? 'primary' : 'default'}>{type === 'certification' ? 'Certification' : 'Training'}</Badge>
       <time datetime={date.toISOString()} class="text-xs text-muted-foreground tabular-nums">{formatDate(date, monthYear)}</time>
     </div>
-    <h3 class="text-xl leading-snug font-medium text-balance">{title}</h3>
-    <p class="mt-1 text-sm text-primary">{issuer}</p>
+    <h3 class="text-xl leading-snug font-semibold text-balance">{title}</h3>
+    <p class="mt-1 text-sm">{issuer}</p>
     {format && <p class="mt-1 text-sm text-muted-foreground">{format}</p>}
 
     {
       skills.length > 0 && (
         <ul class="mt-4 flex flex-wrap gap-1.5">
           {skills.map((s) => (
-            <li class="rounded-full bg-muted px-2.5 py-0.5 text-xs text-muted-foreground">{s}</li>
+            <li class="rounded-md bg-muted px-2.5 py-0.5 text-xs text-muted-foreground">{s}</li>
           ))}
         </ul>
       )

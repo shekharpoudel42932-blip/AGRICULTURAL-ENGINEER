@@ -1,0 +1,42 @@
+---
+/**
+ * Quiet back link at the top of inner pages.
+ *  - default: "Back", returns to the previous page on this site (or `href` if the visitor landed here directly)
+ *  - with `label`: a plain link to a fixed parent page, e.g. "All projects"
+ */
+import Icon from './Icon.astro';
+
+interface Props {
+  href?: string;
+  label?: string;
+}
+const { href = '/', label } = Astro.props;
+---
+
+<div class="mb-8" data-reveal="fade">
+  <a
+    href={href}
+    class="group -my-2 inline-flex items-center gap-1.5 py-2 text-sm text-muted-foreground transition-colors hover:text-foreground"
+    data-back={label ? undefined : ''}
+    data-sound="click"
+  >
+    <Icon name="arrow-left" class="size-4 transition-transform duration-300 group-hover:-translate-x-0.5" />
+    {label ?? 'Back'}
+  </a>
+</div>
+
+<script>
+  // Capture phase, so this runs before Astro's client router handles the link
+  document.addEventListener(
+    'click',
+    (e) => {
+      if (!(e.target as Element).closest?.('[data-back]')) return;
+      if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      // Astro's router keeps a per-visit index here; 0 means this is the first page opened
+      if (!(history.state?.index > 0)) return;
+      e.preventDefault();
+      history.back();
+    },
+    { capture: true },
+  );
+</script>

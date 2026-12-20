@@ -23,7 +23,7 @@ const field =
             <a href={`mailto:${site.email}`} class="link-sweep font-display text-2xl" data-sound="click">{site.email}</a>
             <button
               type="button"
-              class="grid size-9 place-items-center rounded-full border border-border transition-colors hover:border-primary hover:text-primary"
+              class="grid size-9 place-items-center rounded-md border border-border transition-colors hover:border-primary hover:text-primary"
               aria-label="Copy email address"
               data-copy={site.email}
               data-sound="click"
@@ -65,7 +65,7 @@ const field =
               topics.map((t, i) => (
                 <label class="cursor-pointer" data-sound="hover">
                   <input type="radio" name="topic" value={t} class="peer sr-only" checked={i === 0} />
-                  <span class="inline-block rounded-full border border-border px-4 py-2 text-sm transition-colors peer-checked:border-primary peer-checked:bg-primary peer-checked:text-primary-foreground peer-focus-visible:ring-2 peer-focus-visible:ring-ring">
+                  <span class="inline-block rounded-md border border-border px-4 py-2 text-sm transition-colors peer-checked:border-primary peer-checked:bg-primary peer-checked:text-primary-foreground peer-focus-visible:ring-2 peer-focus-visible:ring-ring">
                     {t}
                   </span>
                 </label>
