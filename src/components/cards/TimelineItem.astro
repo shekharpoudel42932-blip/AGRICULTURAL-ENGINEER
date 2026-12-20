@@ -1,4 +1,6 @@
 ---
+import type { CollectionEntry } from 'astro:content';
+
 interface Props {
   title: string;
   subtitle: string;
@@ -6,7 +8,7 @@ interface Props {
   end: string;
   meta?: string;
   summary?: string;
-  highlights?: string[];
+  highlights?: CollectionEntry<'education'>['data']['highlights'];
 }
 const { title, subtitle, start, end, meta, summary, highlights = [] } = Astro.props;
 ---
@@ -21,7 +23,25 @@ const { title, subtitle, start, end, meta, summary, highlights = [] } = Astro.pr
     {
       highlights.length > 0 && (
         <ul class="mt-4 max-w-4xl list-disc space-y-1.5 pl-5 text-muted-foreground marker:text-border">
-          {highlights.map((h) => <li>{h}</li>)}
+          {highlights.map((h) =>
+            typeof h === 'string' ? (
+              <li>{h}</li>
+            ) : (
+              <li>
+                {h.text}{' '}
+                <a
+                  href={h.proof.image}
+                  class="whitespace-nowrap text-foreground underline decoration-1 underline-offset-4 hover:decoration-2"
+                  data-lightbox
+                  data-caption={h.proof.caption ?? h.text}
+                  data-astro-prefetch="false"
+                  data-sound="click"
+                >
+                  {h.proof.label}
+                </a>
+              </li>
+            ),
+          )}
         </ul>
       )
     }
