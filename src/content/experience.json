@@ -1,26 +1,26 @@
 [
   {
-    "id": "akc-nawalparasi",
+    "id": "AKC-Nawalparasi",
     "role": "Agricultural Engineering Consultant, Sub-engineer",
     "organization": "Agriculture Knowledge Center, Nawalparasi (Bardaghat-Susta West)",
     "start": "Apr 2026",
     "end": "Present",
     "location": "Parasi, Nepal",
-    "summary": "Working on the Agriculture Development Program with irrigation: subsidised solar irrigation, shallow tube wells, irrigation canals, Integrated agriculture irrigation development project.",
+    "summary": "At the Agriculture Knowledge Center (AKC), Nawalparasi (West), my role involves managing key regional water resource, administrative, and agricultural initiatives.\n\nIrrigation & Water Resources: Under the Agriculture Development Program with Irrigation, my responsibilities include designing and supporting solar, drip, sprinkler, and fogger irrigation systems, canal networks, shallow tube well installations, and pumping equipment support.\n\nMaize Cultivation & Resilience: Additionally, I lead technical interventions specifically focused on expanding and optimizing sustainable maize cultivation across the district, ensuring reliable water supply for improved crop productivity and resilient farming.\n\nTraining & Coordination: Beyond technical work, I am involved in coordinating training programs and seminars to facilitate farmers, agrovets, local agricultural technicians, and concerned authorities.",    
     "highlights": [
       "Solar irrigation and shallow tube well (STW) schemes",
-      "Irrigation canals and subsidised pumping equipment"
+      "Integrated agriculture irrigation development project "
     ],
     "order": 1
   },
   {
-    "id": "akc-banke",
+    "id": "AKC-Banke",
     "role": "Agricultural Engineer",
     "organization": "Agriculture Knowledge Center, Banke",
     "start": "Feb 2025",
     "end": "Apr 2026",
     "location": "Nepalgunj, Nepal",
-    "summary": "Designed, estimated and closed out subsidised shallow tube well irrigation schemes, and facilitated the distribution of subsidised equipment to farmers.",
+    "summary": "The Agriculture Knowledge Center (AKC), Banke operates under the Ministry of Agriculture, Land Management, and Cooperatives in Lumbini Province to modernize and commercialize farming—bridging research with field-level extension services to enhance productivity, ensure food security, and improve rural livelihoods. It manages government-funded small and micro-irrigation programs (shallow tube wells, water storage structures, drip/sprinkler systems, and subsidized pump sets), farm mechanization (plastic houses, tunnels, tractors, power tillers, and post-harvest structures like grain storage and cold rooms), and capacity building (plant clinics, soil testing, pest awareness, formal trainings, and field demonstrations).\n\nEngineering & Extension: As an Agricultural Engineer, I prepared technical specifications for agricultural machinery, supervised the construction of irrigation schemes and post-harvest infrastructure (such as threshing floors and grain storage structures), and facilitated the distribution of subsidized equipment. I also provided technical estimation and guidance for greenhouse structures, small and micro-irrigation systems, irrigation canals, and farm ponds, while conducting technical seminars and field interactions on irrigation management and farm mechanization.\n\nCollaboration & Digital Systems: I supported cooperative representatives and seed producers in adopting the Digitally Enabled Seed Management System (DESES) developed by the Seed Quality Control Centre under the Government of Nepal. Furthermore, I collaborated with the implementation unit team of the Prime Minister Agricultural Modernization Project (PMAMP) on mechanization and irrigation initiatives.\n\nField Assessment: Using KoboToolbox, I conducted a digital field survey to assess the technical, economic, and social impacts and constraints of subsidized irrigation schemes on farmers' livelihoods. I visited beneficiary farmers to collect data on irrigation use, cropping patterns, productivity, and income, while assessing tube well performance and seasonal fluctuations in groundwater availability—identifying the lack of water storage structures as a predominant challenge in rural communities of Banke.",      
     "highlights": [
       "Design, estimation and work completion reports for subsidised STW schemes",
       "Digital field survey (KoboToolbox) on how subsidised irrigation affects farmers' livelihoods",
@@ -35,7 +35,7 @@
     "start": "Aug 2024",
     "end": "Jan 2025",
     "location": "Kathmandu, Nepal",
-    "summary": "Used FAO's CROPWAT 8.0 to analyse evapotranspiration and rainfall variability, showing that optimised irrigation scheduling could sharply reduce water losses.",
+    "summary": "This organization is a private, profit-oriented company owned by a water resource engineer specializing in the supply, installation, and technical assistance of modern agricultural technologies—such as greenhouse tunnels, drip and sprinkler irrigation systems, and cold rooms—for farmers, agribusinesses, and agricultural institutions. It also collaborates with partner organizations on water-resource and agricultural research, and runs seminars, demonstrations, and training programs on irrigation scheduling and machinery use with local and provincial government bodies. Research: As a Research Associate, my primary focus was studying the Crop Water Requirement (CWR) of major cereal crops by simulating FAO's CROPWAT 8.0 model to analyze evapotranspiration and rainfall variability, which showed that optimized irrigation scheduling could dramatically reduce water losses. By examining Deep Percolation (recharge) values through the daily soil water balance equation, I found that puddle-irrigation for paddy leads to high surface runoff, low soil moisture retention, and very little aquifer recharge—highlighting the need to replace water-intensive crops like rice and sugarcane with drought-resilient varieties. During a brief tenure as a Research Assistant, I also contributed to a collaborative qualitative review of rural-urban migration.\n\nDesign and Estimation: Alongside research, I handled the technical design and material estimation for greenhouse tunnels, drip and sprinkler systems, and farm ponds to help lower initial investment costs and support financial planning.",    
     "highlights": [
       "Estimated deep percolation (recharge) with a daily soil water balance",
       "Showed puddled paddy irrigation drives high runoff and little aquifer recharge"
