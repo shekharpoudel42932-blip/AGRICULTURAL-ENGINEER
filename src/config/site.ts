@@ -40,7 +40,7 @@ export const socials: Social[] = [
 ];
 
 export const stats = [
-  { value: 3, suffix: '+', label: 'Years in the field' },
+  { value: 2, suffix: '+', label: 'Years in the field' },
   { value: 800, suffix: ' ha', label: 'Land under supported irrigation' },
   { value: 3, suffix: ' ', label: 'Organizations worked with' },
   { value: 13, suffix: '', label: 'Engineering projects delivered' },
