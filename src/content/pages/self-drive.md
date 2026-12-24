@@ -1,42 +1,22 @@
 ---
-title: The road that brought me to the field.
+title: A journey through which I am here.
 eyebrow: Self drive
-description: How a dry summer on my family's farm turned into a career spent helping farmers grow more with less water.
-cover: ../../assets/covers/road.jpg
-coverAlt: Illustration of a winding road through green fields at sunrise
+description: No thing is granted, every initiation counts.
 ---
 
-I grew up on a few acres of paddy and wheat, where the year ran on the monsoon calendar and every conversation at
-dinner eventually turned to water: when it would come, how much, and whose turn it was at the canal. I didn't know
-the word "engineering" then, but I spent most afternoons taking apart my father's diesel pump to work out why it
-coughed every time the water table dropped.
-
-## The dry year
-
-In 2014 the rains failed. I watched our neighbours pump day and night, burning diesel they couldn't afford, while
-half the water ran off the far end of the field before it reached the roots. Our yield fell by almost half. It was
-the first time I understood that the problem wasn't only *how much* water we had, but how badly we were using it.
-That summer I decided I wanted to be the person who could fix that.
-
-## Learning the language
-
-Agricultural engineering gave me words and tools for what I had seen as a kid: hydraulics for the pump that
-coughed, soil physics for the water that vanished, and machine design for the tools that wore out my father's back.
-My capstone was a pedal-operated thresher built from scrap steel by a village welder. It was crude, but I learned
-something I still believe: a solution only counts if farmers can afford it, repair it and trust it.
-
-> The best irrigation system is the one a farmer still uses five years after the engineer has left.
-
-## Into the field
-
-My first job put me in orchards and vegetable clusters, designing drip systems and teaching fertigation under the
-shade of a mango tree. I learned more from farmers' questions than from any textbook. Why does the last row always
-dry out? Why does the pump trip at noon? Every question became a small design problem, and every fix earned a
-little more trust.
-
-## What drives me now
-
-Today my research ties low-cost soil sensors to satellite data so irrigation can respond to what the crop actually
-needs, not to the calendar. I still think about that dry summer and the diesel smoke drifting over the fields.
-What keeps me going is simple: helping one more farmer grow a full harvest with less water, less energy and less
-worry, and then sharing what worked so the next engineer can start further down the road.
+## Keeping It Running
+A personal essay
+When I was in grade 10, my father came home after ten years of work in the Gulf. He put his savings into a rice mill that would support our family. Within a year, he died in an accident. The mill was our only income, and none of us knew how to run it. We had no one to guide us and no money to hire an operator.
+Learning to run the mill
+I thought of the ten years my father had spent away so that we could have a better future, and giving up was not an option. I visited nearby rice mills again and again, watching and practising until I could operate and maintain ours. I ran it while completing my SLC and +2, and taught my mother to handle the lighter machines.
+I then left to study Agricultural Engineering almost 500 km from home. Each semester break, I returned to repair machines, manage operations and finances, and make sure my family was secure. Today the mill employs an operator and earns about one million rupees a year on average. It taught me that motivation rooted in responsibility is the most powerful kind.
+## From one mill to shared water
+I now work as an agricultural engineer at the Agriculture Knowledge Centre, and my experience in groundwater schemes has shown me a larger problem. In much of Nepal, water reflects the tragedy of the commons: each user has reason to pump more, while no one alone can protect the aquifer. A family business or a source of income survived when someone takes responsibility for it. Shared water needs the same, from many people at once.
+## What I will do after my master’s
+My aim is to ensure integrated water management at river-basin level, working with local governments, water user associations and government authorities to supply homes, industry, irrigation and ecosystems. My focus will be groundwater recharge modelling, abstraction licensing, farm ponds and recharge pits, catchment hydrology and efficient irrigation planning. The goal is to reduce reactive pumping.
+Where I hope to work
+• Groundwater Resources Development Board
+• Department of Water Resources and Irrigation
+• Department of Water Supply and Sewerage Management
+• International Water Management Institute (IWMI)
+My father built the mill to secure our future, and keeping it running taught me what responsibility means. I want to bring that same commitment to the water that many families depend on.
