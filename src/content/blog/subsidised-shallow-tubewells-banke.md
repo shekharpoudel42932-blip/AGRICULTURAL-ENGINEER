@@ -1,5 +1,5 @@
 ---
-title: "Subsidised shallow tubewells in Banke: what happens after the water comes"
+title: "Subsidised tubewells in Banke"
 description: Field notes from Duduwa and Nepalgunj on how a shallow tubewell is tested, and why a working well is only the start.
 date: 2026-12-24
 tags: [Irrigation, Groundwater, Banke, Field notes]
