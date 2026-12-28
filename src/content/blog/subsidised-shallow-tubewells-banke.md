@@ -32,4 +32,4 @@ The report does not explain why the borewell could not save the crop. But I can 
 
 A similar case happened in the Terai regions (low land area of Nepal) of Madesh Province too. for more detail.(https://www.icimod.org/latest/blogs drought-in-the-grain-basket-a-silent-agricultural-crisis-in-nepals-madhesh-province/).
 
-These are the alarms for future uncertainity. And I want myself to be prepared for this.
+These are the alarms for future uncertainity. And I want myself and my farming communities to be prepared for this.
