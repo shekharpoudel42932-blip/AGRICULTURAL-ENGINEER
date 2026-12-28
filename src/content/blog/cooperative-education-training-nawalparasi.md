@@ -1,7 +1,7 @@
 ---
 title: "Cooperative education in Nawalparasi: why farmers' groups matter to an engineer"
 description: Notes from a training for cooperative members at the Agriculture Knowledge Centre, Parasi, and what cooperatives can do for marginalized farmers.
-date: 2026-12-24
+date: 2026-08-26
 tags: [Training, Cooperatives, Extension, Nawalparasi]
 cover: ../../assets/gallery/cooperative-training-nawalparasi/group-photo.jpg
 coverAlt: "Participants holding the training banner outside the Agriculture Knowledge Centre in Parasi, Nawalparasi"

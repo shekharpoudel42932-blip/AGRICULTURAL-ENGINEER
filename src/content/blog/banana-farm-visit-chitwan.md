@@ -1,7 +1,7 @@
 ---
 title: "Good bananas, poor prices: what farmers in Chitwan told us"
 description: On a farm visit with fellow agricultural engineers, the talk turned to Yellow Sigatoka, middlemen and what imports do to the price of a Nepali banana.
-date: 2026-12-24
+date: 2026-01-13
 tags: [Field notes, Banana, Farm visit, Chitwan]
 cover: ../../assets/gallery/banana-farm-chitwan/farm-visit.jpg
 coverAlt: "Four friends smiling under a large green banana bunch on a farm in Chitwan"

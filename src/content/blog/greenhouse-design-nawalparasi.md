@@ -1,7 +1,7 @@
 ---
 title: "Inside a plastic house in Nawalparasi: design lessons from a seedling nursery"
 description: A walk through a naturally ventilated plastic house in the Terai, and what its roof, sides and shade net say about good design.
-date: 2026-12-24
+date: 2026-11-24
 tags: [Protected cultivation, Greenhouse design, Nawalparasi]
 cover: ../../assets/gallery/greenhouse-nawalparasi/nursery-plastic-house.jpg
 coverAlt: "Beds of vegetable seedlings inside a steel-framed plastic house with black shade nets in Nawalparasi"

@@ -1,7 +1,7 @@
 ---
 title: "Subsidised tubewells in Banke"
 description: Field notes from Duduwa and Nepalgunj on how a shallow tubewell is tested, and why a working well is only the start.
-date: 2026-12-24
+date: 2026-04-25
 tags: [Irrigation, Groundwater, Banke, Field notes]
 cover: ../../assets/gallery/stw-banke/cover-pump-test-duduwa.jpg
 coverAlt: "Water gushing from a pump at a new shallow tubewell beside a ripe wheat field in Narainapur Rural Municipality, Banke"
