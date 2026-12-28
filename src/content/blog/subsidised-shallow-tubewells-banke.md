@@ -30,6 +30,6 @@ One part of the report caught my attention. A local farmer, Safiullah Khan, said
 
 The report does not explain why the borewell could not save the crop. But I can assume possible reasons as I have discussed with 120 household in Banke district. Fuel costs, power supply issues, low water levels in the well all played a role. The point I see is this: having access to a borewell does not mean you can irrigate through a dry spell. Having a regualted pumping rate, a strong insstitution to oversee the abstraction of water and its proper allocation, and farmers involving in Water User Assocition's are some major lacking in these vulnerable regions.
 
-A similar case happened in the Terai regions (low land area of Nepal) of Madesh Province too. for more detail.(https://www.icimod.org/latest/blogs drought-in-the-grain-basket-a-silent-agricultural-crisis-in-nepals-madhesh-province/).
+A similar case happened in the Terai regions (low land area of Nepal) of Madesh Province too. for more detail.(https://www.icimod.org/latest/blogsdrought-in-the-grain-basket-a-silent-agricultural-crisis-in-nepals-madhesh-province/).
 
 These are the alarms for future uncertainity. And I want myself and my farming communities to be prepared for this.
