@@ -17,7 +17,7 @@ gallery:
 A subsidy can put a well in the ground. Training, records and care for the aquifer decide whether it is still useful ten years later.
 ## Key Notes about Narainapur, Banke
 
-In August 2022, during the middle of the monsoon season, the fields in Narainapur began to crack. The paddy saplings that had just been planted dried up quickly. Families started making plans to cross into India in search of work. This was reported by https://kathmandupost.com/climate-environment/2022/08/16 a-dry-spell-in-mid-monsoon-pushes-hundreds-in-banke-to-migrate-to-india.
+In August 2022, during the middle of the monsoon season, the fields in Narainapur began to crack. The paddy saplings that had just been planted dried up quickly. Families started making plans to cross into India in search of work. This was reported by https://kathmandupost.com/climate-environment/2022/08/16a-dry-spell-in-mid-monsoon-pushes-hundreds-in-banke-to-migrate-to-india.
 
 ## A season lost
 
